@@ -1,0 +1,18 @@
+{
+  "business_name": "The Daily Grind",
+  "brand_voice": "warm",
+  "signer": "Mia, The Daily Grind",
+  "contact": "care@thedailygrind.cafe",
+  "staff": ["Mia", "Jordan", "Sofia", "Leo"],
+  "do_not_say": [
+    "our fault",
+    "we are liable",
+    "we were negligent",
+    "negligent",
+    "we admit",
+    "compensation",
+    "we will pay",
+    "lawsuit",
+    "sue"
+  ]
+}

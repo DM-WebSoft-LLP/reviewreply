@@ -1,0 +1,9 @@
+# ReviewReply runs its demo, reply, chat, and tests on the Python standard
+# library only. There are NO required dependencies for mock mode.
+#
+# The following is OPTIONAL and only needed for live use:
+#
+#   anthropic>=0.40    # ClaudeEngine — natural analysis + drafting (needs ANTHROPIC_API_KEY)
+#
+# Install it with:
+#   pip install anthropic
