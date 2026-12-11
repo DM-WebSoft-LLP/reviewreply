@@ -1,0 +1,98 @@
+======================================================================
+  ReviewReply demo  —  The Daily Grind
+  Engine: MockEngine (deterministic, zero API keys)
+======================================================================
+
+  Review 1 of 3
+  ------------------------------------------------------------------
+  ★★★★★  (5/5)  —  Hannah R. on Google
+
+    "Absolutely love this place! Mia was so welcoming and the flat white
+    was the best I've had in months. The atmosphere is cozy and the
+    service was quick. Will definitely be back!"
+
+  Analysis
+  --------
+  Sentiment   : POSITIVE  (5/5 stars)
+  Themes      : service, food_and_drink, wait_time, atmosphere
+  Staff named : Mia
+  Needs human : no
+
+  Drafted reply (warm voice):
+
+    Thank you so much, Hannah R.! It genuinely warmed our hearts to read
+    this. Mia will be so happy to hear this. We're so glad the service
+    and the food and drink made your visit a good one. We can't wait to
+    welcome you back to The Daily Grind.
+
+    — Mia, The Daily Grind
+
+  Saved reply_20261211-170807-954314 -> replies/reply_20261211-170807-954314.json
+======================================================================
+
+  Review 2 of 3
+  ------------------------------------------------------------------
+  ★★☆☆☆  (2/5)  —  Daniel K. on Google
+
+    "Really disappointed. We waited over 40 minutes for our coffees and
+    when they finally arrived they were lukewarm. The staff seemed
+    overwhelmed and nobody apologized. Expected much better for the
+    price."
+
+  Analysis
+  --------
+  Sentiment   : NEGATIVE  (2/5 stars)
+  Themes      : staff, service, food_and_drink, wait_time, value, booking
+  Staff named : —
+  Needs human : no
+
+  Drafted reply (warm voice):
+
+    Hi Daniel K., I'm genuinely sorry to hear about your experience —
+    this isn't the standard we hold ourselves to. How our team made you
+    feel matters to us, and we clearly fell short here. Leaving you
+    feeling let down by our service is the last thing we ever want. I'd
+    like to understand what happened and make it right. Could you reach
+    out to me directly at care@thedailygrind.cafe? Thank you for giving
+    us the chance to put things right.
+
+    — Mia, The Daily Grind
+
+  Saved reply_20261211-170807-955229 -> replies/reply_20261211-170807-955229.json
+======================================================================
+
+  Review 3 of 3
+  ------------------------------------------------------------------
+  ★☆☆☆☆  (1/5)  —  Priya S. on Yelp
+
+    "I got severe food poisoning after eating here on Saturday and ended
+    up in hospital. This is a serious health and safety issue and I am
+    speaking to a lawyer."
+
+  Analysis
+  --------
+  Sentiment   : NEGATIVE  (1/5 stars)
+  Themes      : food_and_drink
+  Staff named : —
+  Needs human : YES
+  Reason      : injury or illness; legal action or threat
+
+  Drafted reply (SAFE HOLDING REPLY — do not auto-post):
+
+    Hi Priya S., thank you for reaching out, and I'm very sorry to hear
+    about this. We take concerns like this extremely seriously. Please
+    contact me directly at care@thedailygrind.cafe so we can look into
+    it properly right away.
+
+    — Mia, The Daily Grind
+
+    !! HUMAN REVIEW REQUIRED — injury or illness; legal action or
+    threat. Do not auto-post. A manager or owner must review this
+    personally before any public reply; the draft above is a safe
+    holding response only.
+
+  Saved reply_20261211-170807-955716 -> replies/reply_20261211-170807-955716.json
+======================================================================
+
+  3 reviews processed, 1 flagged for a human.
+  Drafts appended to replies/replies.jsonl

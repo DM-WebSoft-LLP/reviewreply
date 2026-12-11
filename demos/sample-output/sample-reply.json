@@ -1,0 +1,29 @@
+{
+  "id": "reply_20261211-170807-955716",
+  "captured_at": "2026-12-11T17:08:07",
+  "review": {
+    "text": "I got severe food poisoning after eating here on Saturday and ended up in hospital. This is a serious health and safety issue and I am speaking to a lawyer.",
+    "stars": 1,
+    "author": "Priya S.",
+    "platform": "Yelp",
+    "business": ""
+  },
+  "analysis": {
+    "sentiment": "negative",
+    "stars": 1,
+    "themes": [
+      "food_and_drink"
+    ],
+    "mentions_staff_name": null,
+    "needs_human": true,
+    "escalation_reason": "injury or illness; legal action or threat"
+  },
+  "draft": {
+    "text": "Hi Priya S., thank you for reaching out, and I'm very sorry to hear about this. We take concerns like this extremely seriously. Please contact me directly at care@thedailygrind.cafe so we can look into it properly right away.\n\n\u2014 Mia, The Daily Grind",
+    "tone": "warm",
+    "sentiment": "negative",
+    "needs_human": true,
+    "human_note": "HUMAN REVIEW REQUIRED \u2014 injury or illness; legal action or threat. Do not auto-post. A manager or owner must review this personally before any public reply; the draft above is a safe holding response only.",
+    "themes_referenced": []
+  }
+}
